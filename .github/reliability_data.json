@@ -3,8 +3,8 @@
   "group": "RUXAILAB",
   "pipeline_name": "Reliability",
   "status": "passed",
-  "date": "2026-12-01",
-  "run_id": "46755647960",
+  "date": "2026-12-02",
+  "run_id": "46981015162",
   "summary": {
     "total": 98,
     "passed": 98,
@@ -1819,6 +1819,18 @@
       "score": 100,
       "report_type": "jest",
       "run_id": "46755647960"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "passed",
+      "total": 98,
+      "passed": 98,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0,
+      "score": 100,
+      "report_type": "jest",
+      "run_id": "46981015162"
     }
   ]
 }
